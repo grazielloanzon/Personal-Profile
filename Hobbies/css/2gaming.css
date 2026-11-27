@@ -1,0 +1,82 @@
+.rightContent h2 {
+    font-size: 32px;
+    color: #001845;
+    margin-bottom: 5px;
+}
+
+.rightContent h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #001845;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.games, .games2 {
+    display: flex;
+    height: 350;
+    margin-bottom: 30px;
+}
+
+.valorant, .gta5, .minecraft, .roblox, .coc, .pou {
+    margin-left: 30px;
+    margin-right: 20px;
+    width: 28%;
+    text-align: center;
+    box-shadow: 3px 5px 12px rgb(170, 170, 170);
+    border-radius: 12px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.valorant:hover, .gta5:hover, .minecraft:hover, .roblox:hover, .coc:hover, .pou:hover {
+    transform: scale(1.03);
+}
+
+.valorant img, .gta5 img, .minecraft img, .roblox img, .coc img, .pou img {
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.valorant img:hover, .gta5 img:hover, .minecraft img:hover, .roblox img:hover, .coc img:hover, .pou img:hover {
+    opacity: 0.8;
+}
+
+.instruments2 {
+    display: flex;
+    height: 350;
+    margin-bottom: 30px;
+}
+
+h2 {
+    padding-left: 30px;
+}
+
+h3 {
+    padding-left: 30px;
+}
+
+p {
+    padding-left: 30px;
+    padding-right: 10px;
+}
+
+.title {
+    margin: 10px 0 5px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #001845;
+}
+
+.description {
+    margin: 10px;
+    padding: 10px;
+}

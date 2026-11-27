@@ -1,0 +1,114 @@
+.whoAmI {
+    margin: 0;
+    padding: 0;
+}
+
+.whoAmI-Content {
+    display: flex;
+}
+
+.whoAmI-Content {
+    display: flex;
+    gap: 20px;
+    margin: 10px 30px 20px;
+}
+
+.leftText, .rightText {
+    width: 45%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+}
+
+.leftText p, .rightText p {
+    padding: 0;
+}
+
+.myFavorite {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 30px;
+}
+
+.favoriteCard {
+    text-align: center;
+    width: 170px;
+}
+
+.favoriteCard p {
+    padding: 0;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.favColor, .favFood, .favGame, .favMovie, .favSong {
+    height: 170px;
+    width: 170px;
+    background-size: cover;
+    transition: background-image 0.3s;
+    border-radius: 10px;
+}
+
+.favColor {
+    background-image: url(../img/1.png);
+}
+
+.favColor:hover {
+    background-image: url(../img/7.png);
+}
+
+.favFood {
+    background-image: url(../img/2.png);
+}
+
+.favFood:hover {
+    background-image: url(../img/8.png);
+}
+
+.favSong {
+    background-image: url(../img/3.png);
+}
+
+.favSong:hover {
+    background-image: url(../img/9.png);
+}
+
+.favGame {
+    background-image: url(../img/4.png);
+}
+
+.favGame:hover {
+    background-image: url(../img/10.png);
+}
+
+.favMovie {
+    background-image: url(../img/5.png);
+}
+
+.favMovie:hover {
+    background-image: url(../img/11.png);
+}
+
+.thingsILove {
+    display: flex;
+    gap: 30px;
+    padding: 0 30px 30px;
+}
+
+.lovedMost-left, .hateMost-right {
+    width: 45%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+    padding: 15px;
+}
+
+.lovedMost-left h2, .hateMost-right h2 {
+    padding-left: 10px;
+}
+
+.lovedMost-left p, .hateMost-right p {
+    padding-left: 10px;
+}
+

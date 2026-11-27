@@ -1,0 +1,85 @@
+.rightContent h2 {
+    font-size: 32px;
+    color: #001845;
+    margin-bottom: 5px;
+}
+
+.rightContent h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #001845;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.musicInfo {
+    display: flex;
+    gap: 30px;
+    margin: 20px 30px;
+}
+
+.musicGenre, .musicArtists {
+    width: 37.5%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgb(180, 180, 180);
+}
+
+.instruments {
+    display: flex;
+    gap: 30px;
+    margin: 20px 30px 40px;
+}
+
+.instrumentsLeft, .instrumentsRight {
+    width: 40%;
+    text-align: center;
+    box-shadow: 5px 5px 12px rgb(178, 178, 178);
+    border-radius: 10px;
+    background-color: #8dc4e5;
+    padding-bottom: 15px;
+    transition: 0.3s;
+}
+
+.instrumentsLeft:hover, .instrumentsRight:hover {
+    transform: scale(1.03);
+}
+
+.instrumentsLeft img, .instrumentsRight img {
+    width: 40%;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.instrumentsLeft img:hover, .instrumentsRight img:hover {
+    opacity: 0.8;
+}
+
+h2 {
+    padding-left: 30px;
+}
+
+h3 {
+    padding-left: 30px;
+}
+
+p {
+    padding-left: 30px;
+    padding-right: 10px;
+}
+
+.title {
+    margin: 0;
+    padding: 0;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.description {
+    margin: 10px;
+    padding: 10px;
+}

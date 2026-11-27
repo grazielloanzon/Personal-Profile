@@ -1,0 +1,89 @@
+.familyMembers {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.parents {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.peopleTitle {
+    padding: 0;
+    color: #001845;
+    margin-bottom: 10px;
+}
+
+
+.family > h2 {
+    color: #001845;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.familyDescription {
+    background-color: white;
+    margin: 10px 30px 20px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+    text-align: center;
+}
+
+.familyDescription p {
+    padding: 0;
+    margin: 0;
+}
+
+.mainContent {
+    width: 48%;
+    height: 250px;
+    display: flex;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 3px 5px 12px rgb(180, 180, 180);
+    overflow: hidden;
+}
+
+.mainContent img {
+    height: 200px;
+    width: 200px;
+    margin-top: 25px;
+    margin-left: 25px;
+    object-fit: cover;
+    box-shadow: 3px 4px 10px rgb(178, 178, 178);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.mainContent img:hover{
+    transform: scale(1.03);
+}
+
+.secondContent {
+    margin-right: 20px;
+    padding: 0;
+    width: 50%;
+    text-align: center;
+}
+
+.daughters {    
+    width: 100%;
+    height: 300px;
+    display: flex;
+    gap: 30px;
+}
+
+h2 {
+    padding-left: 30px;
+}
+
+p {
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-top: 0;
+    text-align: left;
+}

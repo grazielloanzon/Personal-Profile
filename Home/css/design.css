@@ -1,0 +1,274 @@
+.parent {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    min-height: 677px;
+    width: 80%;
+    margin: 30px 0px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+}
+
+/*----------NAVIGATION----------*/
+.navigation {
+    background-color: #001845;
+    height: 83px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 35px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.name {
+    font-size: 22px;
+    color: white;
+    margin-right: auto;
+    margin-left: 30px;
+}
+
+.name a:link {
+    text-decoration: none;
+    color: white;
+}
+
+.name a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+.name a:hover {
+    text-decoration: none;
+    color: rgb(0, 170, 255);
+}
+
+.name a:active {
+    text-decoration: none;
+    color: rgb(0, 255, 26);
+}
+
+
+
+/*----------NAVIGATION-horizontal----------*/
+.navbarH {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbarH a{
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbarH > li {
+    margin: 5px;
+    padding: 5px;
+    color: white;
+    
+}
+
+.navbarH a:link {
+    text-decoration: none;
+    color: white;
+}
+
+.navbarH a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+.navbarH a:hover {
+    text-decoration: none;
+    color: black;
+    background-color: white;
+}
+
+.navbarH a:active {
+    text-decoration: none;
+    color: rgb(0, 255, 26);
+    border: 3px solid white;
+}
+
+#navStatus {
+    text-decoration: underline;
+}
+
+/*----------CONTENT----------*/
+.content {
+    min-height: 525px;
+    width: 100%;
+    background-color: #caf0f8;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.welcome {
+    text-align: center;
+    width: 100%;
+}
+
+.mainContent {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 20px;
+    box-sizing: border-box;
+    gap: 5px;
+}
+
+.picture {
+    width: 24%;
+    height: 350px;
+    box-sizing: border-box;
+
+    background-image: url(../img/BANDW.jpg);
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 25px 0 0 25px;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.picture:hover {
+    background-image: url(../img/ORIGINAL.jpg);
+    transform: scale(1.03);
+}
+
+.description {
+    width: 24%;
+    height: 350px;
+    background-color: white;
+    border: none;
+    box-sizing: border-box;
+    border-radius: 0 25px 25px 0;
+    box-shadow: 3px 4px 10px rgb(180, 180, 180);
+    padding: 30px;
+    text-align: left;
+    transition: 0.3s;
+
+}
+
+.description:hover {
+    transform: scale(1.03);
+    background-color: rgb(255, 250, 232);
+}
+
+.interests {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px auto 0;
+    margin-top: 25px;
+}
+
+.interestCard {
+    width: 250px;
+    min-height: 200px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.interestCard:hover {
+    transform:scale(1.03);
+}
+
+.interestCard a {
+    color: white;
+    background-color: #001845;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+    padding: 7px;
+}
+
+.interestCard a:hover {
+    background-color: #012a78;
+}
+
+.solidLine {
+    border-color: black;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.welcome {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    padding: 20px 0 0 0;
+    box-sizing: border-box;
+}
+
+.welcome h2 {
+    margin: 0;
+}
+
+
+/*----------FOOTER----------*/
+.footer {
+    background-color: #001845;
+    height: 70px;
+    width: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.socialsLink img {
+    height: 30px;
+    cursor: pointer;
+}
+
+.socials-text a {
+    color: white;
+    text-decoration: none;
+}
+
+.socials-text a:hover {
+    text-decoration: underline;
+}
+
+.socials-text p {
+    margin: 0;
+    margin-right: 80px;
+    padding: 10px;
+}
+
+#email {
+    margin: 0;
+}
+
+.socials-none img {
+    height: 30px;
+}
+
+.socials-text-none a {
+    color: white;
+    text-decoration: none;
+}
+
+.socials-text-none p {
+    margin: 0;
+    margin-right: 80px;
+    padding: 10px;
+}
